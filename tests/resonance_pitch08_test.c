@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <string.h>
-#include "../firmware/twinwave/pitch_hint.h"
+#include "../module/pitch_hint.h"
 #define OK(x) do{if(!(x)){printf("line %d %s\n",__LINE__,#x);return 1;}}while(0)
 int main(void){
  char b[8];uint8_t g,prev;

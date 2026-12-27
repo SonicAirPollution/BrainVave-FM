@@ -1,0 +1,16 @@
+# Integrating the BrainVave module
+
+The module is a C source component, not a complete firmware. The host owns the device lifecycle, audio routing, rendering, key/encoder polling, flash layout and recovery/update path.
+
+## Compile and audio
+Compile module/port.c only (it includes app.c). Include module/brainvave.h in the host adapter. The current DSP expects 44,100 stereo frames/second, signed interleaved 32-bit samples scaled to approximately signed 24-bit range (±8.3 million). app_render(out, frames, master) accepts master gain 0–4096 and overwrites 2×frames samples. Typical FM-1 callback is 128 frames; one host may use other block sizes but should test them. Use a separate buffer and host-side saturating mix or independent routing. Do not mix the module directly into an unbounded output. app_init() initializes a stopped, quiet layer; app_panic() stops and clears it. tw_bus_active() includes release tails. Never perform flash writes or UI work in the audio interrupt. The module provides logical object IDs; each host must allocate non-overlapping persistent storage. The former fixed FM-1 flash map is intentionally absent.
+
+## UI and scheduling
+Implement the callback contracts in plat.h: monotonic plat_ms(), button/key masks based on declared enums, consumed signed encoder detents, storage load/save, LED publication, RGB565 canvas functions and text-width calculation. bv_cv_begin(w,h,bg) describes a scratch canvas; bv_cv_rect draws a filled rectangle; bv_cv_blit transfers canvas at x/y; bv_cv_text returns next x; bv_text_w returns pixel width. Font IDs 0/1/2 denote small, standard and bold/value faces. A host can provide simple no-op drawing/LED callbacks for headless tests.
+Call app_init() once. On entering the module panel, tw_force_home() and tw_sync_input() can reset page and consume held buttons. app_frame() polls controls and draws on the foreground thread; app_input_only() polls without drawing, tw_draw_only() renders at its own throttle. When the host's UI owns input, call tw_background() on the control loop so session automation continues. Keep foreground write and audio callback behavior consistent with your platform's interrupt safety model; no general multi-thread guarantee is claimed.
+
+Storage load returns bytes read, or -1 on missing/invalid; save returns 0 on success or -1 on failure. Current take/automation data use bounded structures. Use at least 3840 payload bytes per supported object and preserve atomicity in the host, especially across power loss. Do not reuse another firmware's addresses. The host should prevent saves during incompatible operations.
+
+tw_pitch_levels() returns 12 mathematical pitch-class brightness values; tw_pitch_keys_allowed() is false when step LEDs take precedence. tw_pull_reference() returns active beat/center in hundredths of Hz, plus 0–100 pull strength. optional/harmonic_pull.h provides pure GPL-3.0-only helper math (Q12 pitch correction and bounded LFO-rate pull); the host is responsible for connecting it to its own oscillators, respecting clock-synced modulation and smoothing changes. No host voice integration code is included.
+
+The first integration adapted the module to Felucca. That full firmware and its recovery paths belong in the separate integration release. The module-only host tests are not a device flashing qualification.

@@ -1,48 +1,33 @@
-# BrainVave FM & Co.
-**Resonance Series 01 • An ambient sound-design instrument for the M-VAVE FM-1**
+# BrainVave FM
+**A modular soundscape and stereo binaural beat engine for the M-VAVE FM-1 ecosystem.**
 
-![BrainVave 1.3 startup animation, rendered from the firmware](docs/startup.gif)
+BrainVave FM is designed to complement existing FM-1 firmwares rather than replace them. It adds evolving ambient textures, stereo oscillators, harmonic interaction and extensive parameter automation, while allowing each host's native musical engine to retain its identity.
 
-BrainVave FM is a modular soundscape and stereo binaural beat engine designed to complement existing M-VAVE FM-1 firmwares. It adds evolving ambient textures, harmonic interaction and extensive parameter automation, while allowing each host's native musical engine to retain its identity.
+![BrainVave session screen rendered from the module](docs/session.png)
 
-**BrainVave FM & Co.** is the integration series. BrainVave began as the standalone Braintrain/Twinwave app on [fm1-base](https://github.com/charlesvestal/fm1-base), built on [felucca-bsp](https://github.com/hugelton/felucca-bsp). Felucca 1.8.6 is its first host integration: four native tracks plus the BrainVave stereo beat, ocean noise and physically inspired rain soundscape layer. Other host integrations are a future goal, not currently available.
+## BrainVave FM & Co.
+BrainVave began as the standalone Braintrain/Twinwave app on [fm1-base](https://github.com/charlesvestal/fm1-base), built on [felucca-bsp](https://github.com/hugelton/felucca-bsp). **BrainVave FM & Co.** is the series of independently developed host-firmware integrations, with [Felucca](https://github.com/hugelton/Felucca) as the first host. Integrations will be released separately via the [FM Firmware Hub](https://thefirmwarehub.com/), with their own complete corresponding source and licence. Additional integrations are planned, not currently available.
 
-> **v1.3 release candidate:** the native firmware compiled and the host regression/renderer tests passed. A clean local source rebuild reproduced the exact 1.3 candidate byte for byte. BrainVave 1.0 was confirmed on physical hardware. Installation, USB update and recovery checks on this exact v1.3 package are still pending. Do not distribute or submit as a tested stable firmware yet.
->
-> BrainVave is an audio instrument, not a medical device or treatment. The celestial and EEG-band presets are sound-design references, not claims about brain activity or therapeutic outcomes.
+**This repository contains the BrainVave module only.** No Felucca firmware tree, bootloader, vendor SDK, host synthesizer, native flash driver or flashable firmware is bundled. The module needs a host adapter and is not directly flashable. The module uses a 44.1 kHz stereo audio interface. The first Felucca integration was compiled and locally rebuilt byte-for-byte; the exact candidate still awaits physical release-gate checks.
 
-## Features
-- Dry stereo oscillators: carrier 60–600 Hz and stereo difference 0–80 Hz, independent ear levels, musical note hints.
-- White, pink and brown noise with classic or ocean-wave LFO shapes; independent physically inspired rainmaker, wind LFO and envelopes.
-- 29 automation lanes, 1–64 steps each, independent shapes and step masks, recording one/all lanes, seconds/minutes timebase, up to 60-minute sessions.
-- Brain dashboard with stereo phase traces, blue plasma arc and ocean/wind animation; matching note LEDs.
-- Celestial and brainwave reference presets, distinct measured/modelled/symbolic labels, 11 weather choices including Manual.
-- Felucca's native four tracks and sequencing, 13 selectable engines and 72 ambient factory slots (71 unique browsable sounds); harmony pull toward the beat/carrier references.
-- Shared colour palette, animated silent startup and independent transports.
+## Core features
+- Independently adjustable stereo carrier (60–600 Hz) and beat difference (0–80 Hz), with musical pitch hints and per-ear level controls.
+- White, pink, brown and ocean-shaped noise; continuous LFO morphing, envelope shaping, and pan/filter/width modulation.
+- Physically inspired rain with drop size, density, velocity, wind modulation and separate ADSR.
+- 29 automation lanes with 1–64 steps, seconds/minutes timebase, per-step enable, one/all-lane recording, loop and selectable interpolation.
+- Celestial/EEG reference and weather presets, with measured, modelled and symbolic categories kept distinct.
+- Animated brain, stereo phase and ocean visuals plus mathematical pitch-class LED levels. Optional harmonic reference functions for host pitch and LFO adjustment.
 
-## Quick start
-Keep MASTER low, back up your FM-1, and use stereo headphones to hear separated L/R tones. The built-in speaker does not preserve stereo binaural separation. BrainVave boots stopped. Press PLAY/STOP when ready.
+## Source layout
+- [module/](module): portable C DSP, UI and automation; host callbacks in plat.h and public entry points in brainvave.h.
+- [optional/](optional): GPL-3.0-only harmonic pull helper.
+- [data/](data): celestial reference catalogue with source notes.
+- [tests/](tests): module-only host regression tests, no hardware or firmware flash required.
+- [Host API](docs/HOST-API.md) and [module controls](docs/USER-GUIDE.md).
 
-| Control | Function on the BrainVave dashboard |
-|---|---|
-| SELECT | Cycle the eight BrainVave pages |
-| K1 / K2 | Carrier / beat difference |
-| K3 / K4 | Noise colour / level |
-| PRESETS | Celestial or EEG reference |
-| ALGORITHM | Weather recipe |
-| HOME + GLO | Toggle to/from native Felucca |
-| FX | Silence the BrainVave layer |
-| SEQ / EDIT | Session and lane editor |
-| ARP | Rainmaker |
+Build the module by compiling module/port.c as one translation unit, and implement the callbacks specified in module/plat.h. Never separately compile module/app.c, because port.c includes it. Run the tests on a desktop C compiler using python3 tests/run_tests.py (set CC if needed). The module itself has no fixed flash addresses and delegates storage and display to the host.
 
-See the complete [user guide](RESONANCE.md), [ambient preset catalogue](Ambient-bank.csv), and [celestial reference catalogue](celestial-catalog.csv).
+## Credits and licensing
+SonicAirPollution, with AI-assisted implementation and documentation by Polka. Many thanks to Charles Vestal and the fm1-base community, Leo Kuroshita / Hügelton Instruments and the felucca-bsp and Felucca contributors. No affiliation, endorsement or support obligation is implied. See [NOTICE](NOTICE.md), [MPL-2.0](LICENSES/MPL-2.0.txt) for the module files and [GPL-3.0](LICENSE) for GPL-marked optional helper/tests and combined distribution. All existing notices remain.
 
-## Installation and recovery
-The release candidate is named BrainVave-FM-1.3.fwsc; identity FM-1_944. Check the SHA-256 in the release assets and back up your current firmware and projects before installing. Use a known compatible FM-1 flasher with a USB data cable and adequate power. Do not interrupt a normal flash. Start from official V15 or the known-compatible firmware path and follow the [Firmware Hub rescue information](https://thefirmwarehub.com/kb/) if a device fails to update. With BrainVave, the original recovery pathway (OCT−/OCT+ held 5 seconds) is retained; if normal startup fails, consult the official recovery procedures. On newer flash revisions the source accepts both known JEDEC IDs for settings, but testing on both hardware revisions remains to be done.
-
-Native Felucca storage formats are retained; BrainVave has its own automation storage. Cross-firmware projects and saved content are not guaranteed compatible. Keep a separate backup for each firmware.
-
-## Development and credits
-[Building](BUILDING.md) • [Verification](docs/verification.md) • [Reproducible build](docs/release-rebuild-verification.md) • [Hardware release gate](docs/hardware-checklist.md) • [Changes](CHANGELOG.md)
-
-Special thanks to Leo Kuroshita / Hügelton Instruments, Charles Vestal and the fm1-base, felucca-bsp and Felucca communities. This independent project is based on [Felucca](https://github.com/hugelton/Felucca) v1.8.6. Source and bundled assets retain their respective licences: [GPL-3.0-only](LICENSE), [upstream licensing](LICENSING.md), [credits](CREDITS.md), [BrainVave notices](BRAINVAVE-NOTICES.md). Not affiliated with or supported by M-VAVE or Felucca's maintainers.
+BrainVave is a musical sound-design module, not a medical treatment. The reference presets and visualizations do not measure EEG or establish a brain response. A host should start muted and encourage low-level stereo headphone audition.

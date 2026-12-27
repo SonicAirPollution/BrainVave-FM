@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "../firmware/src/harmonic_pull.h"
+#include "../optional/harmonic_pull.h"
 #define OK(x) do{if(!(x)){printf("line %d %s\n",__LINE__,#x);return 1;}}while(0)
 int main(void){
  OK(!pull_pitch(10000,0,100));OK(!pull_pitch(10000,1030,0));OK(!pull_pitch(10000,1000,100));

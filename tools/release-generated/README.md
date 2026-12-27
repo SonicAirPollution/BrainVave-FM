@@ -1,2 +1,0 @@
-# Release-generated headers
-These are the eight C headers used for the verified BrainVave 1.3 native build. They retain the source components' applicable licences; the full generators and their input assets are included. Using these exact headers avoids differences from font rasterizer versions. The release builder compiles all firmware and loader C/assembly from this tree. For development, regenerate with the original build script, with FELUCCA_CPU2=0.

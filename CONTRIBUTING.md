@@ -1,2 +1,0 @@
-# Contributing to BrainVave
-Please report reproducible BrainVave-specific problems in this repository. Include version, FM-1 hardware revision, flasher and reproduction steps; never attach backups or personal information. Keep changes targeted and test native build, audio, project persistence and updater/recovery paths. Keep original copyright/notice files and component licences intact. The combined firmware is GPL-3.0-only; upstream engine and BSP components retain their own licences. See BRAINVAVE-NOTICES.md.
