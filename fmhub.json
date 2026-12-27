@@ -1,0 +1,14 @@
+{
+  "displayname": "BrainVave FM & Co.",
+  "author": "SonicAirPollution",
+  "what": "A modular stereo beat and ambient soundscape engine for the FM-1. Felucca is the first host integration: ocean noise, physical rain and wind, 29 automation lanes, harmonic interaction, and animated brainwave graphics.",
+  "kinds": [
+    "synth"
+  ],
+  "devices": [
+    "m-vave-fm-1"
+  ],
+  "image": "docs/card.png",
+  "color": "#40E7C2",
+  "sounds": "licensed: Felucca original sound bank and ambient derivatives (GPL-3.0-only); Hügelton Sample Pack and Versilian Studios VSCO-2 CE / VCSL (CC0 1.0); new sounds synthesized in code"
+}

@@ -1,0 +1,512 @@
+system,body,radius_km,source,unfolded_hz,beat_hz,octaves_down
+Manual,Manual,,manual,,,0
+Mercury,Mercury,2439.4,radius_sonification,20.4497,20.45,0
+Venus,Venus,6051.8,published_model,9.0100,9.01,0
+Earth,Earth,6371.0084,measured,7.8300,7.83,0
+Earth,Moon,1737.4,radius_sonification,28.7124,28.71,0
+Mars,Mars,3389.5,published_model,8.3100,8.31,0
+Mars,Phobos,11.08,radius_sonification,4502.2559,70.35,6
+Mars,Deimos,6.2,radius_sonification,8045.9671,62.86,7
+Jupiter,Jupiter,69911,published_model,0.6800,0.68,0
+Jupiter,Io,1821.49,radius_sonification,27.3869,27.39,0
+Jupiter,Europa,1560.8,radius_sonification,31.9612,31.96,0
+Jupiter,Ganymede,2631.2,radius_sonification,18.9590,18.96,0
+Jupiter,Callisto,2410.3,radius_sonification,20.6966,20.70,0
+Jupiter,Amalthea,83.5,radius_sonification,597.4251,74.68,3
+Jupiter,Himalia,85,radius_sonification,586.8823,73.36,3
+Jupiter,Elara,,unavailable,,,0
+Jupiter,Pasiphae,,unavailable,,,0
+Jupiter,Sinope,,unavailable,,,0
+Jupiter,Lysithea,,unavailable,,,0
+Jupiter,Carme,,unavailable,,,0
+Jupiter,Ananke,,unavailable,,,0
+Jupiter,Leda,,unavailable,,,0
+Jupiter,Thebe,49.3,radius_sonification,1011.8660,63.24,4
+Jupiter,Adrastea,8.2,radius_sonification,6083.5361,47.53,7
+Jupiter,Metis,21.5,radius_sonification,2320.2324,72.51,5
+Jupiter,Callirrhoe,,unavailable,,,0
+Jupiter,Themisto,,unavailable,,,0
+Jupiter,Megaclite,,unavailable,,,0
+Jupiter,Taygete,,unavailable,,,0
+Jupiter,Chaldene,,unavailable,,,0
+Jupiter,Harpalyke,,unavailable,,,0
+Jupiter,Kalyke,,unavailable,,,0
+Jupiter,Iocaste,,unavailable,,,0
+Jupiter,Erinome,,unavailable,,,0
+Jupiter,Isonoe,,unavailable,,,0
+Jupiter,Praxidike,,unavailable,,,0
+Jupiter,Autonoe,,unavailable,,,0
+Jupiter,Thyone,,unavailable,,,0
+Jupiter,Hermippe,,unavailable,,,0
+Jupiter,Aitne,,unavailable,,,0
+Jupiter,Eurydome,,unavailable,,,0
+Jupiter,Euanthe,,unavailable,,,0
+Jupiter,Euporie,,unavailable,,,0
+Jupiter,Orthosie,,unavailable,,,0
+Jupiter,Sponde,,unavailable,,,0
+Jupiter,Kale,,unavailable,,,0
+Jupiter,Pasithee,,unavailable,,,0
+Jupiter,Hegemone,,unavailable,,,0
+Jupiter,Mneme,,unavailable,,,0
+Jupiter,Aoede,,unavailable,,,0
+Jupiter,Thelxinoe,,unavailable,,,0
+Jupiter,Arche,,unavailable,,,0
+Jupiter,Kallichore,,unavailable,,,0
+Jupiter,Helike,,unavailable,,,0
+Jupiter,Carpo,,unavailable,,,0
+Jupiter,Eukelade,,unavailable,,,0
+Jupiter,Cyllene,,unavailable,,,0
+Jupiter,Kore,,unavailable,,,0
+Jupiter,Herse,,unavailable,,,0
+Jupiter,S/2010 J1,,unavailable,,,0
+Jupiter,S/2010 J2,,unavailable,,,0
+Jupiter,Dia,,unavailable,,,0
+Jupiter,S/2016 J1,,unavailable,,,0
+Jupiter,S/2003 J18,,unavailable,,,0
+Jupiter,S/2011 J2,,unavailable,,,0
+Jupiter,Eirene,,unavailable,,,0
+Jupiter,Philophrosyne,,unavailable,,,0
+Jupiter,S/2017 J1,,unavailable,,,0
+Jupiter,Eupheme,,unavailable,,,0
+Jupiter,S/2003 J19,,unavailable,,,0
+Jupiter,Valetudo,,unavailable,,,0
+Jupiter,S/2017 J2,,unavailable,,,0
+Jupiter,S/2017 J3,,unavailable,,,0
+Jupiter,Pandia,,unavailable,,,0
+Jupiter,S/2017 J5,,unavailable,,,0
+Jupiter,S/2017 J6,,unavailable,,,0
+Jupiter,S/2017 J7,,unavailable,,,0
+Jupiter,S/2017 J8,,unavailable,,,0
+Jupiter,S/2017 J9,,unavailable,,,0
+Jupiter,Ersa,,unavailable,,,0
+Jupiter,S/2011 J1,,unavailable,,,0
+Jupiter,S/2003 J2,,unavailable,,,0
+Jupiter,S/2003 J4,,unavailable,,,0
+Jupiter,S/2003 J9,,unavailable,,,0
+Jupiter,S/2003 J10,,unavailable,,,0
+Jupiter,S/2003 J12,,unavailable,,,0
+Jupiter,S/2003 J16,,unavailable,,,0
+Jupiter,S/2003 J23,,unavailable,,,0
+Jupiter,S/2003 J24,,unavailable,,,0
+Jupiter,S/2010 J3,,unavailable,,,0
+Jupiter,S/2010 J4,,unavailable,,,0
+Jupiter,S/2010 J5,,unavailable,,,0
+Jupiter,S/2010 J6,,unavailable,,,0
+Jupiter,S/2011 J3,,unavailable,,,0
+Jupiter,S/2011 J4,,unavailable,,,0
+Jupiter,S/2011 J5,,unavailable,,,0
+Jupiter,S/2011 J6,,unavailable,,,0
+Jupiter,S/2016 J3,,unavailable,,,0
+Jupiter,S/2016 J4,,unavailable,,,0
+Jupiter,S/2017 J10,,unavailable,,,0
+Jupiter,S/2017 J11,,unavailable,,,0
+Jupiter,S/2017 J12,,unavailable,,,0
+Jupiter,S/2017 J13,,unavailable,,,0
+Jupiter,S/2017 J14,,unavailable,,,0
+Jupiter,S/2017 J15,,unavailable,,,0
+Jupiter,S/2017 J16,,unavailable,,,0
+Jupiter,S/2017 J17,,unavailable,,,0
+Jupiter,S/2017 J18,,unavailable,,,0
+Jupiter,S/2018 J2,,unavailable,,,0
+Jupiter,S/2018 J3,,unavailable,,,0
+Jupiter,S/2018 J4,,unavailable,,,0
+Jupiter,S/2018 J5,,unavailable,,,0
+Jupiter,S/2021 J1,,unavailable,,,0
+Jupiter,S/2021 J2,,unavailable,,,0
+Jupiter,S/2021 J3,,unavailable,,,0
+Jupiter,S/2021 J4,,unavailable,,,0
+Jupiter,S/2021 J5,,unavailable,,,0
+Jupiter,S/2021 J6,,unavailable,,,0
+Jupiter,S/2021 J7,,unavailable,,,0
+Jupiter,S/2021 J8,,unavailable,,,0
+Jupiter,S/2022 J1,,unavailable,,,0
+Jupiter,S/2022 J2,,unavailable,,,0
+Jupiter,S/2022 J3,,unavailable,,,0
+Jupiter,S/2024 J1,,unavailable,,,0
+Saturn,Saturn,58232,published_model,0.9300,0.93,0
+Saturn,Mimas,198.2,radius_sonification,251.6902,62.92,2
+Saturn,Enceladus,252.1,radius_sonification,197.8778,49.47,2
+Saturn,Tethys,531.1,radius_sonification,93.9277,46.96,1
+Saturn,Dione,561.4,radius_sonification,88.8582,44.43,1
+Saturn,Rhea,763.5,radius_sonification,65.3373,65.34,0
+Saturn,Titan,2574.76,published_model,13.4300,13.43,0
+Saturn,Hyperion,135,radius_sonification,369.5185,46.19,3
+Saturn,Iapetus,734.3,radius_sonification,67.9354,67.94,0
+Saturn,Phoebe,106.5,radius_sonification,468.4037,58.55,3
+Saturn,Janus,89.2,radius_sonification,559.2488,69.91,3
+Saturn,Epimetheus,58.2,radius_sonification,857.1305,53.57,4
+Saturn,Helene,18,radius_sonification,2771.3887,43.30,6
+Saturn,Telesto,,unavailable,,,0
+Saturn,Calypso,,unavailable,,,0
+Saturn,Atlas,15.1,radius_sonification,3303.6421,51.62,6
+Saturn,Prometheus,43.1,radius_sonification,1157.4245,72.34,4
+Saturn,Pandora,40.6,radius_sonification,1228.6945,76.79,4
+Saturn,Pan,14,radius_sonification,3563.2140,55.68,6
+Saturn,Ymir,,unavailable,,,0
+Saturn,Paaliaq,,unavailable,,,0
+Saturn,Tarvos,,unavailable,,,0
+Saturn,Ijiraq,,unavailable,,,0
+Saturn,Suttungr,,unavailable,,,0
+Saturn,Kiviuq,,unavailable,,,0
+Saturn,Mundilfari,,unavailable,,,0
+Saturn,Albiorix,,unavailable,,,0
+Saturn,Skathi,,unavailable,,,0
+Saturn,Erriapus,,unavailable,,,0
+Saturn,Siarnaq,,unavailable,,,0
+Saturn,Thrymr,,unavailable,,,0
+Saturn,Narvi,,unavailable,,,0
+Saturn,Methone,,unavailable,,,0
+Saturn,Pallene,,unavailable,,,0
+Saturn,Polydeuces,,unavailable,,,0
+Saturn,Daphnis,,unavailable,,,0
+Saturn,Aegir,,unavailable,,,0
+Saturn,Bebhionn,,unavailable,,,0
+Saturn,Bergelmir,,unavailable,,,0
+Saturn,Bestla,,unavailable,,,0
+Saturn,Farbauti,,unavailable,,,0
+Saturn,Fenrir,,unavailable,,,0
+Saturn,Fornjot,,unavailable,,,0
+Saturn,Hati,,unavailable,,,0
+Saturn,Hyrrokkin,,unavailable,,,0
+Saturn,Kari,,unavailable,,,0
+Saturn,Loge,,unavailable,,,0
+Saturn,Skoll,,unavailable,,,0
+Saturn,Surtur,,unavailable,,,0
+Saturn,Anthe,,unavailable,,,0
+Saturn,Jarnsaxa,,unavailable,,,0
+Saturn,Greip,,unavailable,,,0
+Saturn,Tarqeq,,unavailable,,,0
+Saturn,Aegaeon,,unavailable,,,0
+Saturn,Gridr,,unavailable,,,0
+Saturn,Angrboda,,unavailable,,,0
+Saturn,Skrymir,,unavailable,,,0
+Saturn,Gerd,,unavailable,,,0
+Saturn,S/2004 S26,,unavailable,,,0
+Saturn,Eggther,,unavailable,,,0
+Saturn,S/2004 S29,,unavailable,,,0
+Saturn,Beli,,unavailable,,,0
+Saturn,Gunnlod,,unavailable,,,0
+Saturn,Thiazzi,,unavailable,,,0
+Saturn,S/2004 S34,,unavailable,,,0
+Saturn,Alvaldi,,unavailable,,,0
+Saturn,Geirrod,,unavailable,,,0
+Saturn,S/2004 S7,,unavailable,,,0
+Saturn,S/2004 S12,,unavailable,,,0
+Saturn,S/2004 S13,,unavailable,,,0
+Saturn,S/2004 S17,,unavailable,,,0
+Saturn,S/2004 S21,,unavailable,,,0
+Saturn,S/2004 S24,,unavailable,,,0
+Saturn,S/2004 S28,,unavailable,,,0
+Saturn,S/2004 S31,,unavailable,,,0
+Saturn,S/2004 S36,,unavailable,,,0
+Saturn,S/2004 S37,,unavailable,,,0
+Saturn,S/2004 S39,,unavailable,,,0
+Saturn,S/2004 S40,,unavailable,,,0
+Saturn,S/2004 S41,,unavailable,,,0
+Saturn,S/2004 S42,,unavailable,,,0
+Saturn,S/2004 S43,,unavailable,,,0
+Saturn,S/2004 S44,,unavailable,,,0
+Saturn,S/2004 S45,,unavailable,,,0
+Saturn,S/2004 S46,,unavailable,,,0
+Saturn,S/2004 S47,,unavailable,,,0
+Saturn,S/2004 S48,,unavailable,,,0
+Saturn,S/2004 S49,,unavailable,,,0
+Saturn,S/2004 S50,,unavailable,,,0
+Saturn,S/2004 S51,,unavailable,,,0
+Saturn,S/2004 S52,,unavailable,,,0
+Saturn,S/2004 S53,,unavailable,,,0
+Saturn,S/2004 S54,,unavailable,,,0
+Saturn,S/2004 S55,,unavailable,,,0
+Saturn,S/2004 S56,,unavailable,,,0
+Saturn,S/2004 S57,,unavailable,,,0
+Saturn,S/2004 S58,,unavailable,,,0
+Saturn,S/2004 S59,,unavailable,,,0
+Saturn,S/2004 S60,,unavailable,,,0
+Saturn,S/2004 S61,,unavailable,,,0
+Saturn,S/2005 S4,,unavailable,,,0
+Saturn,S/2005 S5,,unavailable,,,0
+Saturn,S/2005 S6,,unavailable,,,0
+Saturn,S/2005 S7,,unavailable,,,0
+Saturn,S/2006 S1,,unavailable,,,0
+Saturn,S/2006 S3,,unavailable,,,0
+Saturn,S/2006 S9,,unavailable,,,0
+Saturn,S/2006 S10,,unavailable,,,0
+Saturn,S/2006 S11,,unavailable,,,0
+Saturn,S/2006 S12,,unavailable,,,0
+Saturn,S/2006 S13,,unavailable,,,0
+Saturn,S/2006 S14,,unavailable,,,0
+Saturn,S/2006 S15,,unavailable,,,0
+Saturn,S/2006 S16,,unavailable,,,0
+Saturn,S/2006 S17,,unavailable,,,0
+Saturn,S/2006 S18,,unavailable,,,0
+Saturn,S/2006 S19,,unavailable,,,0
+Saturn,S/2006 S20,,unavailable,,,0
+Saturn,S/2006 S21,,unavailable,,,0
+Saturn,S/2006 S22,,unavailable,,,0
+Saturn,S/2006 S23,,unavailable,,,0
+Saturn,S/2006 S24,,unavailable,,,0
+Saturn,S/2006 S25,,unavailable,,,0
+Saturn,S/2006 S26,,unavailable,,,0
+Saturn,S/2006 S27,,unavailable,,,0
+Saturn,S/2006 S28,,unavailable,,,0
+Saturn,S/2006 S29,,unavailable,,,0
+Saturn,S/2007 S2,,unavailable,,,0
+Saturn,S/2007 S3,,unavailable,,,0
+Saturn,S/2007 S5,,unavailable,,,0
+Saturn,S/2007 S6,,unavailable,,,0
+Saturn,S/2007 S7,,unavailable,,,0
+Saturn,S/2007 S8,,unavailable,,,0
+Saturn,S/2007 S9,,unavailable,,,0
+Saturn,S/2007 S10,,unavailable,,,0
+Saturn,S/2007 S11,,unavailable,,,0
+Saturn,S/2009 S1,,unavailable,,,0
+Saturn,S/2009 S2,,unavailable,,,0
+Saturn,S/2019 S1,,unavailable,,,0
+Saturn,S/2019 S2,,unavailable,,,0
+Saturn,S/2019 S3,,unavailable,,,0
+Saturn,S/2019 S4,,unavailable,,,0
+Saturn,S/2019 S5,,unavailable,,,0
+Saturn,S/2019 S6,,unavailable,,,0
+Saturn,S/2019 S7,,unavailable,,,0
+Saturn,S/2019 S8,,unavailable,,,0
+Saturn,S/2019 S9,,unavailable,,,0
+Saturn,S/2019 S10,,unavailable,,,0
+Saturn,S/2019 S11,,unavailable,,,0
+Saturn,S/2019 S12,,unavailable,,,0
+Saturn,S/2019 S13,,unavailable,,,0
+Saturn,S/2019 S14,,unavailable,,,0
+Saturn,S/2019 S15,,unavailable,,,0
+Saturn,S/2019 S16,,unavailable,,,0
+Saturn,S/2019 S17,,unavailable,,,0
+Saturn,S/2019 S18,,unavailable,,,0
+Saturn,S/2019 S19,,unavailable,,,0
+Saturn,S/2019 S20,,unavailable,,,0
+Saturn,S/2019 S21,,unavailable,,,0
+Saturn,S/2019 S22,,unavailable,,,0
+Saturn,S/2019 S23,,unavailable,,,0
+Saturn,S/2019 S24,,unavailable,,,0
+Saturn,S/2019 S25,,unavailable,,,0
+Saturn,S/2019 S26,,unavailable,,,0
+Saturn,S/2019 S27,,unavailable,,,0
+Saturn,S/2019 S28,,unavailable,,,0
+Saturn,S/2019 S29,,unavailable,,,0
+Saturn,S/2019 S30,,unavailable,,,0
+Saturn,S/2019 S31,,unavailable,,,0
+Saturn,S/2019 S32,,unavailable,,,0
+Saturn,S/2019 S33,,unavailable,,,0
+Saturn,S/2019 S34,,unavailable,,,0
+Saturn,S/2019 S35,,unavailable,,,0
+Saturn,S/2019 S36,,unavailable,,,0
+Saturn,S/2019 S37,,unavailable,,,0
+Saturn,S/2019 S38,,unavailable,,,0
+Saturn,S/2019 S39,,unavailable,,,0
+Saturn,S/2019 S40,,unavailable,,,0
+Saturn,S/2019 S41,,unavailable,,,0
+Saturn,S/2019 S42,,unavailable,,,0
+Saturn,S/2019 S43,,unavailable,,,0
+Saturn,S/2019 S44,,unavailable,,,0
+Saturn,S/2020 S1,,unavailable,,,0
+Saturn,S/2020 S2,,unavailable,,,0
+Saturn,S/2020 S3,,unavailable,,,0
+Saturn,S/2020 S4,,unavailable,,,0
+Saturn,S/2020 S5,,unavailable,,,0
+Saturn,S/2020 S6,,unavailable,,,0
+Saturn,S/2020 S7,,unavailable,,,0
+Saturn,S/2020 S8,,unavailable,,,0
+Saturn,S/2020 S9,,unavailable,,,0
+Saturn,S/2020 S10,,unavailable,,,0
+Saturn,S/2020 S11,,unavailable,,,0
+Saturn,S/2020 S12,,unavailable,,,0
+Saturn,S/2020 S13,,unavailable,,,0
+Saturn,S/2020 S14,,unavailable,,,0
+Saturn,S/2020 S15,,unavailable,,,0
+Saturn,S/2020 S16,,unavailable,,,0
+Saturn,S/2020 S17,,unavailable,,,0
+Saturn,S/2020 S18,,unavailable,,,0
+Saturn,S/2020 S19,,unavailable,,,0
+Saturn,S/2020 S20,,unavailable,,,0
+Saturn,S/2020 S21,,unavailable,,,0
+Saturn,S/2020 S22,,unavailable,,,0
+Saturn,S/2020 S23,,unavailable,,,0
+Saturn,S/2020 S24,,unavailable,,,0
+Saturn,S/2020 S25,,unavailable,,,0
+Saturn,S/2020 S26,,unavailable,,,0
+Saturn,S/2020 S27,,unavailable,,,0
+Saturn,S/2020 S28,,unavailable,,,0
+Saturn,S/2020 S29,,unavailable,,,0
+Saturn,S/2020 S30,,unavailable,,,0
+Saturn,S/2020 S31,,unavailable,,,0
+Saturn,S/2020 S32,,unavailable,,,0
+Saturn,S/2020 S33,,unavailable,,,0
+Saturn,S/2020 S34,,unavailable,,,0
+Saturn,S/2020 S35,,unavailable,,,0
+Saturn,S/2020 S36,,unavailable,,,0
+Saturn,S/2020 S37,,unavailable,,,0
+Saturn,S/2020 S38,,unavailable,,,0
+Saturn,S/2020 S39,,unavailable,,,0
+Saturn,S/2020 S40,,unavailable,,,0
+Saturn,S/2020 S41,,unavailable,,,0
+Saturn,S/2020 S42,,unavailable,,,0
+Saturn,S/2020 S43,,unavailable,,,0
+Saturn,S/2020 S44,,unavailable,,,0
+Saturn,S/2020 S45,,unavailable,,,0
+Saturn,S/2020 S46,,unavailable,,,0
+Saturn,S/2020 S47,,unavailable,,,0
+Saturn,S/2020 S48,,unavailable,,,0
+Saturn,S/2020 S49,,unavailable,,,0
+Saturn,S/2023 S1,,unavailable,,,0
+Saturn,S/2023 S2,,unavailable,,,0
+Saturn,S/2023 S3,,unavailable,,,0
+Saturn,S/2023 S4,,unavailable,,,0
+Saturn,S/2023 S5,,unavailable,,,0
+Saturn,S/2023 S6,,unavailable,,,0
+Saturn,S/2023 S7,,unavailable,,,0
+Saturn,S/2023 S8,,unavailable,,,0
+Saturn,S/2023 S9,,unavailable,,,0
+Saturn,S/2023 S10,,unavailable,,,0
+Saturn,S/2023 S11,,unavailable,,,0
+Saturn,S/2023 S12,,unavailable,,,0
+Saturn,S/2023 S13,,unavailable,,,0
+Saturn,S/2023 S14,,unavailable,,,0
+Saturn,S/2023 S15,,unavailable,,,0
+Saturn,S/2023 S16,,unavailable,,,0
+Saturn,S/2023 S17,,unavailable,,,0
+Saturn,S/2023 S18,,unavailable,,,0
+Saturn,S/2023 S19,,unavailable,,,0
+Saturn,S/2023 S20,,unavailable,,,0
+Saturn,S/2023 S21,,unavailable,,,0
+Saturn,S/2023 S22,,unavailable,,,0
+Saturn,S/2023 S23,,unavailable,,,0
+Saturn,S/2023 S24,,unavailable,,,0
+Saturn,S/2023 S25,,unavailable,,,0
+Saturn,S/2023 S26,,unavailable,,,0
+Saturn,S/2023 S27,,unavailable,,,0
+Saturn,S/2023 S28,,unavailable,,,0
+Saturn,S/2023 S29,,unavailable,,,0
+Saturn,S/2023 S30,,unavailable,,,0
+Saturn,S/2023 S31,,unavailable,,,0
+Saturn,S/2023 S32,,unavailable,,,0
+Saturn,S/2023 S33,,unavailable,,,0
+Saturn,S/2023 S34,,unavailable,,,0
+Saturn,S/2023 S35,,unavailable,,,0
+Saturn,S/2023 S36,,unavailable,,,0
+Saturn,S/2023 S37,,unavailable,,,0
+Saturn,S/2023 S38,,unavailable,,,0
+Saturn,S/2023 S39,,unavailable,,,0
+Saturn,S/2023 S40,,unavailable,,,0
+Saturn,S/2023 S41,,unavailable,,,0
+Saturn,S/2023 S42,,unavailable,,,0
+Saturn,S/2023 S43,,unavailable,,,0
+Saturn,S/2023 S44,,unavailable,,,0
+Saturn,S/2023 S45,,unavailable,,,0
+Saturn,S/2023 S46,,unavailable,,,0
+Saturn,S/2023 S47,,unavailable,,,0
+Saturn,S/2023 S48,,unavailable,,,0
+Saturn,S/2023 S49,,unavailable,,,0
+Saturn,S/2023 S50,,unavailable,,,0
+Saturn,S/2023 S51,,unavailable,,,0
+Saturn,S/2023 S52,,unavailable,,,0
+Saturn,S/2023 S53,,unavailable,,,0
+Saturn,S/2023 S54,,unavailable,,,0
+Saturn,S/2023 S55,,unavailable,,,0
+Saturn,S/2023 S56,,unavailable,,,0
+Saturn,S/2023 S57,,unavailable,,,0
+Saturn,S/2023 S58,,unavailable,,,0
+Saturn,S/2023 S59,,unavailable,,,0
+Saturn,S/2023 S60,,unavailable,,,0
+Saturn,S/2023 S61,,unavailable,,,0
+Saturn,S/2023 S62,,unavailable,,,0
+Saturn,S/2023 S63,,unavailable,,,0
+Uranus,Uranus,25362,published_model,2.4400,2.44,0
+Uranus,Ariel,578.9,radius_sonification,86.1720,43.09,1
+Uranus,Umbriel,584.7,radius_sonification,85.3172,42.66,1
+Uranus,Titania,788.9,radius_sonification,63.2336,63.23,0
+Uranus,Oberon,761.4,radius_sonification,65.5175,65.52,0
+Uranus,Miranda,235.8,radius_sonification,211.5564,52.89,2
+Uranus,Cordelia,,unavailable,,,0
+Uranus,Ophelia,,unavailable,,,0
+Uranus,Bianca,,unavailable,,,0
+Uranus,Cressida,,unavailable,,,0
+Uranus,Desdemona,,unavailable,,,0
+Uranus,Juliet,,unavailable,,,0
+Uranus,Portia,,unavailable,,,0
+Uranus,Rosalind,,unavailable,,,0
+Uranus,Belinda,,unavailable,,,0
+Uranus,Puck,,unavailable,,,0
+Uranus,Caliban,,unavailable,,,0
+Uranus,Sycorax,,unavailable,,,0
+Uranus,Prospero,,unavailable,,,0
+Uranus,Setebos,,unavailable,,,0
+Uranus,Stephano,,unavailable,,,0
+Uranus,Trinculo,,unavailable,,,0
+Uranus,Francisco,,unavailable,,,0
+Uranus,Margaret,,unavailable,,,0
+Uranus,Ferdinand,,unavailable,,,0
+Uranus,Perdita,,unavailable,,,0
+Uranus,Mab,,unavailable,,,0
+Uranus,Cupid,,unavailable,,,0
+Uranus,S/2025 U1,,unavailable,,,0
+Uranus,S/2023 U1,,unavailable,,,0
+Neptune,Neptune,24622,published_model,2.3300,2.33,0
+Neptune,Triton,1352.6,radius_sonification,36.8808,36.88,0
+Neptune,Nereid,170,radius_sonification,293.4412,73.36,2
+Neptune,Naiad,29,radius_sonification,1720.1723,53.76,5
+Neptune,Thalassa,40,radius_sonification,1247.1249,77.95,4
+Neptune,Despina,74,radius_sonification,674.1216,42.13,4
+Neptune,Galatea,79,radius_sonification,631.4556,78.93,3
+Neptune,Larissa,96,radius_sonification,519.6354,64.95,3
+Neptune,Proteus,208,radius_sonification,239.8317,59.96,2
+Neptune,Halimede,,unavailable,,,0
+Neptune,Psamathe,,unavailable,,,0
+Neptune,Sao,,unavailable,,,0
+Neptune,Laomedeia,,unavailable,,,0
+Neptune,Neso,,unavailable,,,0
+Neptune,Hippocamp,,unavailable,,,0
+Neptune,S/2002 N5,,unavailable,,,0
+Neptune,S/2021 N1,,unavailable,,,0
+Ceres,Ceres,469.7,radius_sonification,106.2061,53.10,1
+Pluto,Pluto,1188.3,radius_sonification,41.9801,41.98,0
+Pluto,Charon,606,radius_sonification,82.3185,41.16,1
+Pluto,Nix,18,radius_sonification,2771.3887,43.30,6
+Pluto,Hydra,18.5,radius_sonification,2696.4863,42.13,6
+Pluto,Kerberos,6,radius_sonification,8314.1660,64.95,7
+Pluto,Styx,5.2,radius_sonification,9593.2684,74.95,7
+Eris,Eris,1200,radius_sonification,41.5708,41.57,0
+Makemake,Makemake,714,radius_sonification,69.8669,69.87,0
+Haumea,Haumea,715,radius_sonification,69.7692,69.77,0
+Brainwave,Sub-delta 0.1,,eeg_band_reference,0.1,0.10,0
+Brainwave,Sub-delta 0.25,,eeg_band_reference,0.25,0.25,0
+Brainwave,Sub-delta 0.4,,eeg_band_reference,0.4,0.40,0
+Brainwave,Delta 0.5,,eeg_band_reference,0.5,0.50,0
+Brainwave,Delta 1,,eeg_band_reference,1,1.00,0
+Brainwave,Delta 2,,eeg_band_reference,2,2.00,0
+Brainwave,Delta 3,,eeg_band_reference,3,3.00,0
+Brainwave,Delta 3.5,,eeg_band_reference,3.5,3.50,0
+Brainwave,Theta 4,,eeg_band_reference,4,4.00,0
+Brainwave,Theta 5,,eeg_band_reference,5,5.00,0
+Brainwave,Theta 6,,eeg_band_reference,6,6.00,0
+Brainwave,Theta 7,,eeg_band_reference,7,7.00,0
+Brainwave,Theta 7.5,,eeg_band_reference,7.5,7.50,0
+Brainwave,Alpha 8,,eeg_band_reference,8,8.00,0
+Brainwave,Alpha 9,,eeg_band_reference,9,9.00,0
+Brainwave,Alpha 10,,eeg_band_reference,10,10.00,0
+Brainwave,Alpha 11,,eeg_band_reference,11,11.00,0
+Brainwave,Alpha 12,,eeg_band_reference,12,12.00,0
+Extended,Alpha 13,,eeg_band_reference,13,13.00,0
+Extended,Beta 14,,eeg_band_reference,14,14.00,0
+Extended,Beta 16,,eeg_band_reference,16,16.00,0
+Extended,Beta 20,,eeg_band_reference,20,20.00,0
+Extended,Beta 24,,eeg_band_reference,24,24.00,0
+Extended,Beta 28,,eeg_band_reference,28,28.00,0
+Extended,Beta 30,,eeg_band_reference,30,30.00,0
+Extended,Gamma 32,,eeg_band_reference,32,32.00,0
+Extended,Gamma 35,,eeg_band_reference,35,35.00,0
+Extended,Gamma 40,,eeg_band_reference,40,40.00,0
+Extended,Gamma 45,,eeg_band_reference,45,45.00,0
+Extended,Gamma 50,,eeg_band_reference,50,50.00,0
+Extended,Gamma 55,,eeg_band_reference,55,55.00,0
+Extended,Gamma 60,,eeg_band_reference,60,60.00,0
+Extended,Gamma 65,,eeg_band_reference,65,65.00,0
+Extended,Gamma 70,,eeg_band_reference,70,70.00,0
+Extended,Gamma 75,,eeg_band_reference,75,75.00,0
+Extended,Gamma 80,,eeg_band_reference,80,80.00,0

@@ -1,0 +1,24 @@
+name: BrainVave bug report
+description: Report a reproducible problem with this independent FM-1 firmware.
+labels: [bug]
+body:
+  - type: input
+    id: firmware
+    attributes:
+      label: BrainVave version and device revision
+      placeholder: "1.3, FM-1 (original or newer flash chip)"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+      description: Include an error message or screen photo if useful. Do not include personal data or device backups.
+    validations:
+      required: true
