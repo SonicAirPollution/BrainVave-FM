@@ -5,6 +5,9 @@ BrainVave FM is designed to complement existing FM-1 firmwares rather than repla
 
 ![BrainVave session screen rendered from the module](docs/session.png)
 
+## Standalone edition
+BrainVave FM also runs directly on fm1-base as its own ambient soundscape instrument. Standalone 1.3 has passed the native build and host simulator tests, including silent startup, calibrated stereo tones, rain/noise, automation persistence and simulated stereo USB capture. Physical testing of this standalone binary is pending. The flash file and full corresponding standalone build source will be distributed as release assets; the main branch remains reusable module source only. No Felucca synthesizer is included in the standalone edition.
+
 ## BrainVave FM & Co.
 BrainVave began as the standalone Braintrain/Twinwave app on [fm1-base](https://github.com/charlesvestal/fm1-base), built on [felucca-bsp](https://github.com/hugelton/felucca-bsp). **BrainVave FM & Co.** is the series of independently developed host-firmware integrations, with [Felucca](https://github.com/hugelton/Felucca) as the first host. Integrations will be released separately via the [FM Firmware Hub](https://thefirmwarehub.com/), with their own complete corresponding source and licence. Additional integrations are planned, not currently available.
 
